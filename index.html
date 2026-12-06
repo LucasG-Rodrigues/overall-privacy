@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Overall</title>
+  <style>
+    :root {
+      --bg: #080a10;
+      --card: #12151f;
+      --border: #222634;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #0a84ff;
+      --cyan: #00f0ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 28px 16px 64px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      color: var(--cyan);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      line-height: 1.2;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 28px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--accent);
+    }
+    p, li {
+      color: #cbd5e1;
+      font-size: 14.5px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 0;
+    }
+    li { margin-bottom: 6px; }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">OVERALL • PRIVACIDADE &amp; LGPD</span>
+    <h1>Política de Privacidade</h1>
+    <p class="updated">Última atualização: Dezembro de 2026</p>
+
+    <section>
+      <h2>1. Dados que coletamos</h2>
+      <p>O aplicativo <strong>Overall</strong> coleta apenas as informações necessárias para registrar sua evolução física, sincronizar backups e oferecer análises personalizadas:</p>
+      <ul>
+        <li><strong>Dados de conta (opcional):</strong> endereço de e-mail e nome de exibição ao criar uma conta para backup em nuvem.</li>
+        <li><strong>Dados de treino e nutrição:</strong> rotinas, exercícios, cargas, repetições, esforço percebido (RPE), refeições, metas de macronutrientes e medidas corporais informadas por você.</li>
+        <li><strong>Fotos escolhidas por você:</strong> imagens selecionadas da câmera ou galeria para montar cards pós-treino são processadas localmente no dispositivo e não são enviadas aos nossos servidores.</li>
+        <li><strong>Interações com o Coach IA:</strong> perguntas enviadas ao assistente, acompanhadas do resumo de treinos, dieta e memória de preferências que você escolher salvar.</li>
+        <li><strong>Dados de assinatura:</strong> status de assinatura (Gratuito ou Overall PRO) validado via Google Play e RevenueCat. Não temos acesso aos dados do seu cartão de crédito.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Como usamos seus dados</h2>
+      <ul>
+        <li>Exibir gráficos de evolução, recordes pessoais (PRs), sugestões de progressão e sistema de níveis/ligas.</li>
+        <li>Realizar backup e restauração do seu histórico caso você troque de aparelho.</li>
+        <li>Gerar orientações de treino e nutrição através do Coach IA, respeitando cotas de uso diário.</li>
+        <li>Identificar falhas técnicas e melhorar a estabilidade do aplicativo.</li>
+      </ul>
+      <p><strong>Não vendemos, alugamos nem compartilhamos seus dados pessoais para fins publicitários.</strong></p>
+    </section>
+
+    <section>
+      <h2>3. Armazenamento e parceiros de infraestrutura</h2>
+      <p>O aplicativo opera no modelo <em>offline-first</em>: seus registros ficam salvos localmente no seu aparelho. Quando você ativa a conta em nuvem ou utiliza o Coach IA, os dados trafegam criptografados via HTTPS pelos seguintes provedores:</p>
+      <ul>
+        <li><strong>Supabase:</strong> autenticação e banco de dados em nuvem com controle de acesso individual (Row Level Security).</li>
+        <li><strong>Google Gemini API:</strong> processamento das mensagens enviadas ao Coach IA através de servidor intermediário seguro.</li>
+        <li><strong>Google Play Billing / RevenueCat:</strong> processamento e validação de assinaturas.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Seus direitos (LGPD) e exclusão de conta</h2>
+      <p>Em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você pode acessar, corrigir ou excluir seus dados a qualquer momento:</p>
+      <ul>
+        <li><strong>Exclusão direta no aplicativo:</strong> acesse <em>Início &gt; Configurações &gt; Conta e Backup na Nuvem &gt; Excluir conta e dados na nuvem</em>. Sua conta e todos os backups armazenados no servidor são removidos imediatamente.</li>
+        <li><strong>Exclusão de dados locais:</strong> basta limpar os dados do aplicativo nas configurações do Android ou desinstalá-lo.</li>
+        <li><strong>Solicitação por e-mail:</strong> caso não tenha mais acesso ao aplicativo, envie um pedido para <a href="mailto:suporte@overallapp.com.br">suporte@overallapp.com.br</a> informando o e-mail cadastrado.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Público-alvo e contato</h2>
+      <p>O Overall é destinado a maiores de 16 anos e tem caráter informativo de acompanhamento esportivo, não substituindo avaliação médica ou nutricional presencial.</p>
+      <p>Dúvidas sobre privacidade ou suporte: <a href="mailto:suporte@overallapp.com.br">suporte@overallapp.com.br</a></p>
+    </section>
+
+    <footer>
+      Overall App • Todos os direitos reservados
+    </footer>
+  </main>
+</body>
+</html>
